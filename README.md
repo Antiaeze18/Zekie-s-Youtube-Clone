@@ -1,4 +1,4 @@
-YouTube Clone (Frontend Project)
+HTML5Frontend Project)
 
 Description
 This is a YouTube-inspired web interface built to practice responsive layout design,
@@ -13,7 +13,7 @@ Features
 
 Tech Stack
 - HTML5
-- CSS3 (Flexbox & Grid)
+- CSS(Flexbox & Grid)
 
 Purpose
 Built as a learning project to strengthen frontend structure, layout replication,
