@@ -1,0 +1,75 @@
+
+.photo-thumbnail {
+  width:100%
+  
+}
+
+.p1{
+ font-weight: 500;
+ margin-top: 0px;
+ font-size: 14px;
+ line-height: 20px;
+ margin-bottom: 10px;
+}
+
+.p2,
+.p3{
+ display:block;
+ color: grey;
+ font-size: 14px;
+}
+.p2{
+ margin-bottom: 5px;
+}
+
+.profile-picture{
+ width: 36px;
+ border-radius: 30px;
+}
+.thumbnail-row{
+ margin-bottom: 8%;
+ position: relative;
+}
+
+.video-info-grid{
+ display: grid;
+ grid-template-columns: 50px 1fr;
+}
+.video-grid{
+ background-color: rgb(255, 255, 255);
+ display: grid;
+ grid-template-columns: 1fr 1fr 1fr;
+ column-gap: 20px;
+ row-gap:40px ;
+
+
+ 
+}
+
+@media {max-width: 750px;} {
+.video-grid[
+   grid-template-columns: 1fr 1fr;
+]
+}
+
+@media {min-width:751px;} amd {max-width: 999px;} {
+.video-grid[
+    grid-template-columns: 1fr 1fr 1fr;
+]
+}
+
+@media{min-width: 1000px;} {
+.video-grid[
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+]
+}
+
+.video-time1{
+  position: absolute;
+  background-color: black;
+  color: white;
+  bottom: 8px;
+  right: 5px;
+  padding: 4px;
+  border-radius: 2px;
+}
