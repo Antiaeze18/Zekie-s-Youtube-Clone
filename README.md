@@ -1,4 +1,4 @@
-HTML5Frontend Project)
+HTML5(Frontend Project)
 
 Description
 This is a YouTube-inspired web interface built to practice responsive layout design,
